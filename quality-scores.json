@@ -1,0 +1,5032 @@
+[
+  {
+    "slug": "rootsculinair-nl",
+    "score": 90,
+    "tier": "excellent"
+  },
+  {
+    "slug": "kuysten-watersport-nl",
+    "score": 88,
+    "tier": "excellent"
+  },
+  {
+    "slug": "househunting-nl",
+    "score": 84,
+    "tier": "excellent"
+  },
+  {
+    "slug": "destadsboot-nl",
+    "score": 82,
+    "tier": "excellent"
+  },
+  {
+    "slug": "vean-tattoo-nl",
+    "score": 80,
+    "tier": "excellent"
+  },
+  {
+    "slug": "airbnb-fr",
+    "score": 78,
+    "tier": "good"
+  },
+  {
+    "slug": "dekolenmeesters-nl",
+    "score": 78,
+    "tier": "good"
+  },
+  {
+    "slug": "sanderoudshoorn-nl",
+    "score": 78,
+    "tier": "good"
+  },
+  {
+    "slug": "vandersande-nl",
+    "score": 78,
+    "tier": "good"
+  },
+  {
+    "slug": "dutchwoodenhouses-nl",
+    "score": 75,
+    "tier": "good"
+  },
+  {
+    "slug": "finetattooworks-nl",
+    "score": 75,
+    "tier": "good"
+  },
+  {
+    "slug": "maes-beauty-nl",
+    "score": 75,
+    "tier": "good"
+  },
+  {
+    "slug": "yachtservicevlot-nl",
+    "score": 75,
+    "tier": "good"
+  },
+  {
+    "slug": "alewijnse-com",
+    "score": 74,
+    "tier": "good"
+  },
+  {
+    "slug": "emilyshealthybar-com",
+    "score": 74,
+    "tier": "good"
+  },
+  {
+    "slug": "hollandandbarrett-nl",
+    "score": 74,
+    "tier": "good"
+  },
+  {
+    "slug": "lawfox-nl",
+    "score": 74,
+    "tier": "good"
+  },
+  {
+    "slug": "booking-com",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "dilemmakitchen-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "drsmile-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "enjoywell-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "holidu-com",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "kentiethomas-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "korsemakelaars-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "laugemantandartspraktijk-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "risingbastards-com",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "sieradenmeisje-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "smaakcateraar-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "treatwell-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "vanderheijdenyachts-com",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "vil-nl",
+    "score": 72,
+    "tier": "good"
+  },
+  {
+    "slug": "annaskincare-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "campanyon-com",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "flekss-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "fortunakliniek-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "hartkliniek-com",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "horloge-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "humankind-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "kindergarden-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "linberg-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "maravilla-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "rondvaartbreda-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "sisana-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "veelsoeps-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "wandertinyhouse-nl",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "watrflag-com",
+    "score": 70,
+    "tier": "good"
+  },
+  {
+    "slug": "artmoments-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "breda-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "devikids-com",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "eugenevanbaal-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "fysio-breda-org",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "hekkelman-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "houseofpertijs-com",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "indoorski-com",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "juridischloket-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "knettervers-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "kraamzorgmama-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "laviethenailhouse-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "makelaarinbreda-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "mazeadvocatuur-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "salon-labeaute-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "schoonheidssalonbowien-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "singeladvocaten-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "st-annaverloskundigen-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "vangurpjuweliers-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "vanliessummakelaars-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "walmans-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "watersportbaantilburg-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "willemschilderwerken-nl",
+    "score": 68,
+    "tier": "average"
+  },
+  {
+    "slug": "app-bookingexperts-nl",
+    "score": 67,
+    "tier": "average"
+  },
+  {
+    "slug": "hermsenmakelaarsnijmegen-nl",
+    "score": 67,
+    "tier": "average"
+  },
+  {
+    "slug": "kolmeijernijmegen-nl",
+    "score": 67,
+    "tier": "average"
+  },
+  {
+    "slug": "clinias-nl",
+    "score": 66,
+    "tier": "average"
+  },
+  {
+    "slug": "despelendekinderopvang-nl",
+    "score": 66,
+    "tier": "average"
+  },
+  {
+    "slug": "haykojewels-com",
+    "score": 66,
+    "tier": "average"
+  },
+  {
+    "slug": "horloge-sieraden-nl",
+    "score": 66,
+    "tier": "average"
+  },
+  {
+    "slug": "kernmakelaars-nl",
+    "score": 66,
+    "tier": "average"
+  },
+  {
+    "slug": "lindeloof-jewels-nl",
+    "score": 66,
+    "tier": "average"
+  },
+  {
+    "slug": "alveo-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "bmi-clinic-com",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "compananny-com",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "drimmelenyachtcenter-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "erafocus-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "fysiohatert-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "gloow-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "hendriks-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "huid-atelier-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "interhouse-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "kentalis-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "kinderdagverblijfplukdedag-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "lamgat-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "lessismorenijmegen-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "salonindewatten-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "skinenbeautyatelier-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "soeteman-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "the-mean-machine-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "theskinstore-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "uwsieraad-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "vbtverhuurmakelaars-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "verfspuitwerk-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "vrouwenklinieknijmegen-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "wesseldijkopleidingen-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "wildenbergadvocaten-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "wilhelminaparktandartsen-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "wonenmetrutger-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "zanafysio-nl",
+    "score": 65,
+    "tier": "average"
+  },
+  {
+    "slug": "cityclinics-nl",
+    "score": 64,
+    "tier": "average"
+  },
+  {
+    "slug": "h2tandartsen-nl",
+    "score": 64,
+    "tier": "average"
+  },
+  {
+    "slug": "hofmans-events-nl",
+    "score": 64,
+    "tier": "average"
+  },
+  {
+    "slug": "inbeeldmakelaardij-nl",
+    "score": 64,
+    "tier": "average"
+  },
+  {
+    "slug": "kraamzorgzuidgelderland-nl",
+    "score": 64,
+    "tier": "average"
+  },
+  {
+    "slug": "lunavi-nl",
+    "score": 64,
+    "tier": "average"
+  },
+  {
+    "slug": "amphia-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "artinails-beauty-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "ggdwestbrabant-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "highfive-food-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "houwenmakelaars-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "lassus-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "salonlamirage-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "schilderbedrijfkwast-nl",
+    "score": 63,
+    "tier": "average"
+  },
+  {
+    "slug": "allroundpainters-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "anwb-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "audika-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "beyond-ink-tattoo-com",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "bunkerbasement-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "chimneyamsterdam-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "cwz-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "defijnproeversbreda-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "dietvorstborman-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "drive2b-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "eyecare-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "finetattoo-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "foodenjoyce-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "fundamentmakelaarstaxateurs-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "ggdgelderlandzuid-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "goldpalace-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "health-valley-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "hestia-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "hostelroots-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "in-motionbreda-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "ion-nijmegen-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "juwelier-rijken-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "kensbeautyclinic-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "kookers-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "kraamzorgeersteknuffel-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "leendersschilderwerk-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "maudlegal-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "robdisbergen-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "salonbijdehand-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "sloepverhuurbreda-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "theibrowfactory-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "tilburgahoi-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "ultrabeauty-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "vandereerdenadvocatuur-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "vantilburgbotenstalling-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundigenijmegenwest-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundighuis-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "viaviela-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "vloerisolatienijmegen-com",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "wereldkoksnijmegen-nl",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "what-els-com",
+    "score": 62,
+    "tier": "average"
+  },
+  {
+    "slug": "healthvalley-nl",
+    "score": 61,
+    "tier": "average"
+  },
+  {
+    "slug": "hielpijncentrum-com",
+    "score": 61,
+    "tier": "average"
+  },
+  {
+    "slug": "advocatencollectieftilburg-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "aphroditeclinic-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "beautysciencestudio-com",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "blue-legal-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "brunet-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "comfortfires-com",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "creet-ink-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "dejongholland-com",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "donna-baby",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "echobinnenpret-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "futurayachts-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "gezondheidswinkel-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "hannehaves-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "helixfysiotherapie-com",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "homanmakelaardij-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "huidverbeteringbijbritt-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "hypodomus-breda-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "innerlightbeauty-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "junglehoek-com",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "juweliertoewater-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "klusbedrijfwhem-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "ltj-schilderwerken-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "maartenskliniek-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "sebastiaankookt-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "sensadvocaten-com",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "sportieftilburg-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "startdrivingbreda-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "tantepindakaas-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "thepersonalhealthplan-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "tiny-house-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "universalyachtpaint-com",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundigen-lingewaard-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "vip-rijschool-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "vnnails-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "wscbastion-nl",
+    "score": 60,
+    "tier": "average"
+  },
+  {
+    "slug": "goudmerk-com",
+    "score": 59,
+    "tier": "average"
+  },
+  {
+    "slug": "hetinktlokaal-nl",
+    "score": 59,
+    "tier": "average"
+  },
+  {
+    "slug": "jachthaveneldorado-nl",
+    "score": 59,
+    "tier": "average"
+  },
+  {
+    "slug": "alleskidzkinderopvang-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "ambiancehaarden-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "artemis-verloskundigen-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "azalp-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "bendechef-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "bredajuwelier-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "chiaranailbar-com",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "dehonneurs-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "deoor-zaak-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "detandendokters-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "ellegeboortezorg-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "enjoybeautysalon-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "filimo-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "foodboxcatering-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "fysiotherapie-breda-pluk-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "gelijkgeslaagd-com",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "goedmedischcentrum-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "headspaparadise-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "hertoghsadvocaten-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "hoppenbrouwers-advocatuur-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "houtkachels-com",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "iambarksy-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "intonijmegen-com",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "juwelierroyals-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "karocare-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "klapkot-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "kraamzorggerian-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "lsbeauty-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "rokslaw-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "schepenkring-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "sevaesthetic-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "snelrijlessen-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "stantoonen-schilderwerken-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "tandartssmile-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "tilburg-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "timostaste-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "tinyhousehub-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "tpakhuuslandhorst-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "tresart-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "ugcheyendael-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "vanhuijkelomschilderwerken-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundigenlev-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundigenoosterhout-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundigenpraktijkmeander-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "vermeulenklusbedrijf-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "vintagetattoo-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "vpwijchen-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "vsocheque-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "wancodoehetzelf-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "wittetandencentrum-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "zuyderleven-nl",
+    "score": 58,
+    "tier": "average"
+  },
+  {
+    "slug": "blixemnijmegen-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "bronverloskunde-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "culinicecatering-com",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "guyotadvocaten-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "heebingwatersport-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "hoefnagelsmarine-com",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "huisartsenmcno-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "ijzeradvocaten-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "jachtchartercornelissen-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "jackandjackys-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "justfoodcatering-nl",
+    "score": 57,
+    "tier": "average"
+  },
+  {
+    "slug": "beautyandskinclinic-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "boxcomplex-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "cirusso-com",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "echopraktijkvitabella-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "gimbrerelegal-com",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "health-nature-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "hennies-salon-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "horchneradvocaten-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "huisartsenmcow-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "isatis-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "jachthavenhetloo-nl",
+    "score": 56,
+    "tier": "average"
+  },
+  {
+    "slug": "a-skin-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "alchemistshop-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "arendse-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "babettedegraeve-com",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "benc-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "bootjevarenbreda-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "bronadvocaten-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "cateringroyale-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "coppeshoorzorg-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "de-batavier-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "defysioboutique-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "dentalclinics-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "dijoschilderwerken-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "esfinge-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "floreverloskunde-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "forwardadvocaten-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "fysio-nz-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "fysioteambreda-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "galinitilburg-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "goudzaken-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "happy-hippies-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "healthlions-com",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "hetboothuijs-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "homegardenshop-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "houseoftherisingsun-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "huurrechtadvocaatbreda-com",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "indekempen-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "isaantattoostudio-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "jachtchartervissers-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "jagers-catering-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "k-eet-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "kliniekvoormondgezondheid-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "kraamburopvg-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "kraamzorgroza-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "learn2drivebreda-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "marshebreda-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "mc-westerhage-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "rjculinair-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "schoonenberg-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "schoonheidsmoment-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "sculpturednails-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "serenitytilburg-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "snelgeslaagd-com",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "stallingdekrekel-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "stanjo-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "studiokleigoed-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "sunspabenelux-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tandarts-breda-boeimeer-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tandartsbosch-nijmegen-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tandzorgclinic-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tattoostudiokanto-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tekstmakerij-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "thenanny24-7-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tierelantijnbreda-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "timelesstattooandbeautystudio-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tiny-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tinyhouseworld-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tomslunch-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tomstaste-com",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "totalhealth-eu",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "traiteurcateringrommens-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "tripleflametattoo-com",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "twister-breda-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "vaccinatiecentrum-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "vanherwijnenstalling-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundigenettenleur-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "verloskundigenvita-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "vindenadvocaten-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "wardswereldkeuken-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "wbvs-advocaten-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "weijersriooltechniek-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "zeilmakerijdeoversteek-nl",
+    "score": 55,
+    "tier": "average"
+  },
+  {
+    "slug": "artandink-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "beterhoren-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "cryon-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "deblauwekachel-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "gewoonbijush-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "healtality-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "hoveniersbedrijfsmolders-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "jachtstal7hills-nl",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "kareldewit-com",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "kleurwens-eu",
+    "score": 54,
+    "tier": "average"
+  },
+  {
+    "slug": "all-rounddakonderhoud-nl",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "blossommama-nl",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "buikgevoeldoula-com",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "garagepark-nl",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "govers-eu",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "heleendewinter-nl",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "itand-nl",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "jachtwerfrhederlaag-nl",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "kdvpindakaas-nl",
+    "score": 53,
+    "tier": "average"
+  },
+  {
+    "slug": "1stalling-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "advocaatfamilierechtbreda-com",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "annature-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "ateliertheelicht-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "bellaride-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "binkenpartners-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "bredakinderopvang-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "cirkelairhealth-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "contentplus-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "damenadvocatuur-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "degraafadvocatuur-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "douniquenails-myshopify-com",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "elwyschutten-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "fireplace-haarden-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "fysio-de-enk-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "fysiokracht-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "fysiotherapiebredaoost-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "fysiotherapiedeoversteek-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "hairbeautycorner-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "hetkraamnest-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "hvdaqua-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "inkannenenkruikenbreda-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "jachtservicegooimeer-com",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "jhte-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "kaaijadvocaten-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "kdvbijons-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "kooijoptiek-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "lenselinkadvocatuur-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "luchtig-nu",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "matibeauty-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "mbmakelaars-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "roetned-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "royals-trouwringen-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "simplyme-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "snowwaxjob-com",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "stallingbreda-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "stallingnoordoost-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "stmakelaars-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "tabularasatattoo-com",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "tandarts-tilburg-zuid-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "tandartspraktijkcornelissen-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "tandrijkmondzorg-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "tandzorg-tilburg-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "thuiscreche-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "tinyhousealba-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "toverster-net",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "tuincentrumoutlet-com",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "waalpaintings-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "watersportbreda-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "ysveldfysio-nl",
+    "score": 52,
+    "tier": "average"
+  },
+  {
+    "slug": "advocaatfamilierechttilburg-com",
+    "score": 51,
+    "tier": "average"
+  },
+  {
+    "slug": "groeisamenkdv-nl",
+    "score": 51,
+    "tier": "average"
+  },
+  {
+    "slug": "jachtwerfvdkrogt-nl",
+    "score": 51,
+    "tier": "average"
+  },
+  {
+    "slug": "allesomtelassen-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "arbeidsrechtadvocaatnijmegen-net",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "babycloudkraamzorg-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "bijkinderstad-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "boccacatering-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "breda-fysiotherapie-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "buiten-nu",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "cateringboerderijtantesaartje-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "cyclusnijmegen-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "de-botterhoek-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "defensa-nu",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "detandenblekernijmegen-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "driessenmakelaardij-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "ehealthventuresgroup-com",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "fysionovio-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "fysiotherapienijmegen-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "gobcare4kids-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "health-thing-com",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "hetekipoplocatie-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "hvanderweerden-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "jachtservicewillemstad-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "jgboats-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "kanoclubtilburg-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "kdvdekleineboom-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "kraamzorgbelieve-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "marchellegers-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "roofinnovations-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "schildermatos-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "schmidtmedica-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "srnbeauty-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "tandartshogevught-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "tandartslent-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "tandartspraktijknijmegen-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "tattoobreda-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "the-obl-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "tonisfysio-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "tpcentrum-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "valkshr-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "wedohealthy-nl",
+    "score": 50,
+    "tier": "average"
+  },
+  {
+    "slug": "fysisfysiotherapie-nl",
+    "score": 49,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jacopsfysiotherapie-nl",
+    "score": 49,
+    "tier": "below-average"
+  },
+  {
+    "slug": "activehealthgroup-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "arslan-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "attirance-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautyatelierbysjanice-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautysalonzenmoments-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "betonlookenmeer-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bondhealth-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "browbartilburg-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bvandenhovenjachtbouw-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "classicplaza-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "cvt-breda-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dayasfood-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "debrakkentuin-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "defysioo-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "deschildersnijmegen-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dmz-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fixitklusservice-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysioragas-sip-com",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapiebrakkenstein-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapiedukenburg-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "glas-in-lood-biz",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "heidesmid-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "hettroontje-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jachttrans-com",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "josvanriswick-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kachelschoon-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kdvhupsakee-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kleinwijs-com",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kraamzorgsandravos-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "liquidsky-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "rogamakelaars-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schippersvolk-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "sense-of-beauty-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "sneepadvocaten-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "snoek-bovy-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stallingbrabant-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "staltheunissen-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "storimansenpartners-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "swartbox-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandarts-expert",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsnijmegen-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandwerk-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "thcdudok-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tigra-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tilburgsewatersportvereniging-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tinyhousetholen-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "topzorggroep-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vakgaragevanrijen-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vmschilderstucwerken-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vthadvocatuur-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "wiesberg-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "zonne-straaltjes-nl",
+    "score": 48,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beauty-expert-nl",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "cateringvanalex-nl",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapieypelaar-nl",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "gobtoppie-nl",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "hollebollegijs-eu",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jr-onderhoud-nl",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandarts-steenbergen-nl",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartswouter-nl",
+    "score": 47,
+    "tier": "below-average"
+  },
+  {
+    "slug": "babydot-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautybyroos-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautyvit-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bijviv-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bredahuurrechtadvocaat-com",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bsibreda-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "de-opkamer-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dehooghoveniers-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapieruitersbos-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "hakimigevelrenovatie-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "hetvoske-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "husmanschilders-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jagervanderkamp-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "klusbedrijfintact-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kremersadvocaten-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsenweeshuis-tandartsennet-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsspoedpraktijk-nl",
+    "score": 46,
+    "tier": "below-average"
+  },
+  {
+    "slug": "allsafe-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "asterixhouses-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautyandsmile-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautysalonlaperla-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bodyfreezebreda-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "devoort-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "emshealthclub-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "friendlydriving-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapieheusdenhout-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jouwlokaleschilder-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kraamzorgsaskiazorgt-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "maxgymfysio-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schilderjansen-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "shurgard-com",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "smidje-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stalling31-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stallingcampersafe-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stallingprinsenbeek-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "struijk-audiciens-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsdebiezen-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartspraktijkdukenburg-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsvandijck-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tc-nijmegen-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tdnl-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tpjp-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vandenenden-shipyards-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "verloskundigenprinsenbeemden-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vreemdelingenrechtadvocaatbreda-nl",
+    "score": 45,
+    "tier": "below-average"
+  },
+  {
+    "slug": "allpa-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "baby-en-zo-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautyateliernijmegen-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautypoint-alma-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "berenbootbavel-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "breda-schoonheidssalon-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bricoja-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "callofbeautystudio-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "coo-metaal-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "cutefornails-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "deba-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "debsbeautyenskincare-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "destalling-bavel-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "doornbosfysio-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "focusfysiotherapie-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysioheksenwiel-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapieskiandre-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "hansjanssen-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "hertendave-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jeroenvanderput-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kinopparadijs-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "laurencewandafwerking-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "maeslaw-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsenpraktijkbelcrum-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsnijmegenoost-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "taskani-com",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tcsw-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tijsadvocatuur-nl",
+    "score": 44,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beauty-bar-yvette-1-salonized-com",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautybyjosy-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautystudionijmegen-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "brabants-beautyhuis-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "cheonsabeauty-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "harmbecking-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "hoorserviceschram-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartsnajem-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandteteringen-nl",
+    "score": 43,
+    "tier": "below-average"
+  },
+  {
+    "slug": "123gold-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "arcusletselschade-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "attis-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautybarlafleur-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautysalonbygrace-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bijzondereschilderijen-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "botenspuiterijbrabant-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bruistentotaalafbouw-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dafrigian-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "debruijnenschoonderwoerd-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dental365-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "ehcfysio-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiocore-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "gebr-rutten-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jolandonkerscaravanstalling-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kinopkasteel-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kraamzorglief-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "mama-2b-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "marzee-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "scheepswerf-vdhoeven-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schilders-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schouwenpaleis-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "sintanna12-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "skinclinicnijmegen-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "specsavers-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stallingterover-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "steverink-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "strafrechtadvocaatbreda-com",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartspraktijkbrandebeemd-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tcspoorlaan-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tilburgschilder-com",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tjil-net",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tpnijverheidssingel-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vancreijcaravansbv-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "watersportpiushaven-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "yangawatersport-nl",
+    "score": 42,
+    "tier": "below-average"
+  },
+  {
+    "slug": "barryscatering-nl",
+    "score": 41,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautyliciousbreda-nl",
+    "score": 41,
+    "tier": "below-average"
+  },
+  {
+    "slug": "byfeyzabeauty-nl",
+    "score": 41,
+    "tier": "below-average"
+  },
+  {
+    "slug": "advocatenkantooradvance-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "b-vdb-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautybydj-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautynailsnijmegen-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "besthealthsupport-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bredaschilder-com",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "colorzschilderwerken-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dakengevelwerk-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dehukkiepuk-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "ellzasbeautybar-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysioflores-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapie-danielsplein-nijmegen-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "jachtenwildbeheerheumen-nijmegen-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "lasandjewellery-com",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "mateijsenwatersport-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schildersbedrijfreeshof-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "spiritinstyle-com",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stootlijst-com",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "strafrechtadvocaatmv-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tandartspraktijkgiekerkstraat-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "trailerhelling-com",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "yuux-nl",
+    "score": 40,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bbhouse-nl",
+    "score": 39,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautycareby-dominique-nl",
+    "score": 39,
+    "tier": "below-average"
+  },
+  {
+    "slug": "123wonen-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "ak-advocaten-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "audinc-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beauty-nailz-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bioresonantiebreda-com",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bootstal-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "chrisbakkerdak-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "corinpedicure-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dakspecialistaarts-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "dental-styling-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fix-it-riool-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiocenterbreda-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "josephschilderwerken-info",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "koremanadvocatuur-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "leefstijlcentrumbreda-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "marcobroeders-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schilderbreda-net",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schildernijmegen-com",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schildertilburg-com",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "secretsofbeautysalon-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "siebeljuweliers-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stalling37molenschot-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stefansschilderwerken-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stucvlies-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "verloskundigenpraktijkhetbegin-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "verweijadvocaten-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vpgscheepsservice-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "zzbeautysupport-nl",
+    "score": 38,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschoolspitz-nl",
+    "score": 37,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beautynahid-nl",
+    "score": 37,
+    "tier": "below-average"
+  },
+  {
+    "slug": "all-units-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschooldidactiek-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "beauty-vision",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "camperstallingmolenschot-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "creatiefschilderwerk-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "enjoyskincare-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kireinaskinbykrisha-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "lazanclud-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "swaansschilderwerken-nl",
+    "score": 36,
+    "tier": "below-average"
+  },
+  {
+    "slug": "4dentalsmile-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "artbytar-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschool-keizerkarelplein-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "bjutizm-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "caravanstallingopsteegh-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "ekbouwen-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysio-noorderster-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapie4all-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "gastouderopvang-dorst-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kinmakelaars-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kooijmanhoortoestellen-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "lokaleschilder-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "marie-loux-com",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "schilder-eco",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "sebas-schildersbedrijf-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "skintreatmentsbymaaike-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stbeautyhouse-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stichtingsoos-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "tiny-haus-am-see-jimdosite-com",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vanschieadvocaten-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vanvlietadvocaten-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "verloskundigenluna-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "verloskundigesiegrid-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "verstegenwatersport-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vynailsnijmegen-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "wsvmaasenwaal-nl",
+    "score": 35,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschoolmanders-nl",
+    "score": 34,
+    "tier": "below-average"
+  },
+  {
+    "slug": "caravanstalling-overbetuwe-nl",
+    "score": 34,
+    "tier": "below-average"
+  },
+  {
+    "slug": "caravanstallingvangansen-nl",
+    "score": 34,
+    "tier": "below-average"
+  },
+  {
+    "slug": "almety-com",
+    "score": 33,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschoolchantaldamen-nl",
+    "score": 33,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschoolsuus-nl",
+    "score": 33,
+    "tier": "below-average"
+  },
+  {
+    "slug": "caravanstallingoeffelt-nl",
+    "score": 33,
+    "tier": "below-average"
+  },
+  {
+    "slug": "abcjuwelier-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschool-marco-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "caravanstallingdriel-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "gastouderlilia-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kersversgeboortezorg-com",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "loefbijter-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "salonyourbeauty-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "snepvangersfysiotherapie-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stalling-hazeldonk-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vandevoorenschilderwerken-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "verloskundigenpraktijknintu-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "watersportverenigingbreda-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "wolfscaravanstalling-nl",
+    "score": 32,
+    "tier": "below-average"
+  },
+  {
+    "slug": "altijdlentekinderopvang-nl",
+    "score": 31,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschooljohanbos-nl",
+    "score": 31,
+    "tier": "below-average"
+  },
+  {
+    "slug": "abeltje-kinderopvang-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "autorijschool-wilma-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "diva-beautysalon-salonized-com",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysioneerbosch-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "fysiotherapiebottendaal-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "kraamzorgbusra-mijngeboortezorg-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "li-rosa-gastouderopvang-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "magicbeautycentertilburg-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "mannaertsappels-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "sakyanttattoo-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "stallinghuis-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "vanbreukelenmakelaardij-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "xpect013-nl",
+    "score": 30,
+    "tier": "below-average"
+  },
+  {
+    "slug": "antonissenterheijden-nl",
+    "score": 29,
+    "tier": "poor"
+  },
+  {
+    "slug": "autorijschoolnimma-nl",
+    "score": 29,
+    "tier": "poor"
+  },
+  {
+    "slug": "adrievermeulenschilderwerken-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "atsaskia-jouwweb-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "dewildenhoek-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "enak-enak-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "gastouderjanneke-wordpress-com",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "korvn-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "kraamzorgdeniz-mijngeboortezorg-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "markdemoor-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "mauricetoonen-schilderwerken-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "rondvaartbootbrabant-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "smcp-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "stallingdemast-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "vananken-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "vroedvrouwnoorverloskunde-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "xtrememarinesports-nl",
+    "score": 28,
+    "tier": "poor"
+  },
+  {
+    "slug": "depandabeertjes-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "looijschilder-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "lucardi-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "rutgersrecreatie-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "spiegel-kind-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "verbeek-makelaars-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "zorgkaartnederland-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "motorskills-nl",
+    "score": 25,
+    "tier": "poor"
+  },
+  {
+    "slug": "advocatenkantoor-kremer-nl",
+    "score": 22,
+    "tier": "poor"
+  },
+  {
+    "slug": "dekeentjes-jouwweb-nl",
+    "score": 22,
+    "tier": "poor"
+  },
+  {
+    "slug": "kober-nl",
+    "score": 22,
+    "tier": "poor"
+  },
+  {
+    "slug": "kwik-fit-nl",
+    "score": 22,
+    "tier": "poor"
+  },
+  {
+    "slug": "makelaarsander-nl",
+    "score": 22,
+    "tier": "poor"
+  },
+  {
+    "slug": "schilderlessen-nu",
+    "score": 22,
+    "tier": "poor"
+  },
+  {
+    "slug": "snackkaroplocatie-nl",
+    "score": 22,
+    "tier": "poor"
+  },
+  {
+    "slug": "fresha-com",
+    "score": 20,
+    "tier": "poor"
+  },
+  {
+    "slug": "kion-nl",
+    "score": 20,
+    "tier": "poor"
+  },
+  {
+    "slug": "marjanvanheerde-nl",
+    "score": 20,
+    "tier": "poor"
+  },
+  {
+    "slug": "salon-the-beautyplace-nl",
+    "score": 20,
+    "tier": "poor"
+  },
+  {
+    "slug": "verloskundigenpraktijkcareforyou2-nl",
+    "score": 20,
+    "tier": "poor"
+  },
+  {
+    "slug": "yourbeautyclinic-nl",
+    "score": 20,
+    "tier": "poor"
+  },
+  {
+    "slug": "andrefrank-eu",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "dollekensschilderwerken-nl",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "kinderdagverblijfdametjesheertjes-nl",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "leverman-nl",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "makelaarshuysjohanna-nl",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "stallingsbedrijf-net",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "vanlangevelde-nl",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "vienx-beauty-bar-salonized-com",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "witadi-com",
+    "score": 18,
+    "tier": "poor"
+  },
+  {
+    "slug": "agnesbeautybalance-nl",
+    "score": 12,
+    "tier": "error"
+  },
+  {
+    "slug": "foreverjong-nl",
+    "score": 12,
+    "tier": "error"
+  },
+  {
+    "slug": "zinrtattoo-nl",
+    "score": 12,
+    "tier": "error"
+  },
+  {
+    "slug": "ehp-makelaardij-nl",
+    "score": 10,
+    "tier": "error"
+  },
+  {
+    "slug": "soeq-nl",
+    "score": 10,
+    "tier": "error"
+  },
+  {
+    "slug": "delaure-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "dewaalschilderwerken-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "drive4success-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "drksonline-com",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "duxadvocaten-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "echoppernijmegen-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "ekoplaza-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "facebook-com",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "first-finish-com",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "freijsendijkstra-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "fvermeulen-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "fysiomore-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "instagram-com",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "kraamzorgnur-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "kraamzorgvanilse-com",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "m-facebook-com",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "rst-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "schildersbedrijfmariekegrotenhuis-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "schildersbedrijfopmeer-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "schildersbedrijfpicobellobreda-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "sensecity-nu",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "skiwebshop-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "stallingwestbrabant-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "warmteservice-nl",
+    "score": 8,
+    "tier": "error"
+  },
+  {
+    "slug": "assouiki-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "kinderdagverblijf-villakakelbont-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "kochadvocaten-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "kuklaclinicbeautycenter-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "lesgo-rijinstructeur-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "liwang-ink",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "marcopas-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mcdent-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mcflek-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mcno-fysiodewedren-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mdfantasy-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "meandertinyhouse-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mechelmakelaardij-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "medi-fysio-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "medifitfysiotherapie-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "meliuspijnzorg-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "melvindavies-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "miekerobben-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "miesbeautyenhair-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mijuofficial-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mileniabeauty-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mindfulfysiotherapienijmegen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "minebeauty-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "minervakids-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "minieskinderdagverblijf-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mkeschilderwerk-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mmfysio-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mollerencools-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mondhygienedebres-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mondzorgcentrumtakenhofplein-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mondzorgclinics-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mondzorgoost-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mondzorgpraktijknijmegen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mondzorgtilburgwest-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "monne-zorgenbeweging-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mooibijesther-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "morehands-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mostwantedtattoo-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mvdk-advocaten-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "my-jewellery-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "myhealth-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "myhealthclub-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mylife-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mylookbeautysalon-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mymenuweb-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "mytinyhome-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nagelstudiosaigon-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nagelstudiotilburg-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nail-beauty-ivof-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nailartclub-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nancys-nails-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nannyinhuis-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nauticashop-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nestverloskundigen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "newcare-kraamzorg-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "newgenerationink-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "newwavejewelry-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nexthome-vastgoed-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nextroofdakdekkers-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nijenhuis-sa-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nijmeegseontbijtservice-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nijmegen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nijmegenactief-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nijmegendetandarts-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nijmegenschilder-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nivoxl-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nl-itla-eu",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nl-ivof-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nl-pandora-net",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nlcitymap-org",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nlmapinfo-org",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nlmaplink-top",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nlmapnext-top",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nlmapway-org",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nlroutes-org",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nlviewmap-org",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "noctuaverloskundigen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "norlandia-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nova-verkeersopleidingen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "odeverloskundigen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "okaannemers-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "okaeri-tinyhouse-be",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "onedayclinic-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "onefortheroad-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "onsfysiopraktijken-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "openhaardencentrumbreda-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "orthobrainhealth-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pacificshipyards-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "paintonline-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "paluchiewicz-online",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "partou-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "partyservicemilder-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "passantenhavenbreda-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "paulvanzeelandjuweliers-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pdwartendesign-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "penswatersport-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "perfectdaknederland-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "personalfitnessnederland-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "piazzani-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "piercingboutique-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pietjetten-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pitcameleon-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "piushavenculinair-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "plek17-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "powerhealth-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "praktijkgh3laan-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "praktijkmuizenberg-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "praktijknuvola-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "prawokarne-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "premiumcarefysiotherapie-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pretechopraktijktilburg-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "prikkerstattooclub-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pro-art-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "prodeoadvocaatbreda-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "prodeoadvocaatnijmegen-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pullesmakelaardij-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "pure4beauty-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "purple-catering-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "puur-verloskunde-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "puurnaturalskin-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "qasioun-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "qualityyachtservice-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "quibusgastouderopvang-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "quickpro-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "raafadvocaten-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "radboudumc-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "raedsman-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rdj-schilderwerken-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "realhealth-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rebalancefysio-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "reeth-store",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "reninaildesign-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "revaq-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "riaspassievoorkraamzorg-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "riegner-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijinstructeuropleidingen-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijopleidingmary-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschool-deoversteek-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschool-ivo-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschool-sama-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschool-speed-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschool076-breda-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolanwar-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolbreda-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolcinodrive-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolconnectie-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolcorrect-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolcreatief-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschooldiversity-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolericvandervelden-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolharmles-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoollinda-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolpioneers-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolpluim-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolq-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolviaruud-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "rijschoolvlek-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "sites-google-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "vanniftrikadvocatuur-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "violetcosmetic-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "wereldzaak-com",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "woelewippie-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "zagers-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "nd-awake-nl",
+    "score": 5,
+    "tier": "error"
+  },
+  {
+    "slug": "advocaatinbreda-nl",
+    "score": 4,
+    "tier": "error"
+  },
+  {
+    "slug": "arsibel-nl",
+    "score": 4,
+    "tier": "error"
+  }
+]

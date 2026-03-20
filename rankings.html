@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AESTHETIC INDEX — 1006 Sites Ranked</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,400;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #080808;
+    --surface: #111;
+    --border: #1e1e1e;
+    --border-bright: #2e2e2e;
+    --text: #e8e8e0;
+    --muted: #555;
+    --dim: #333;
+    --accent: #c8f53a;
+    --accent-dim: rgba(200,245,58,0.12);
+    --accent-glow: rgba(200,245,58,0.06);
+    --tier-excellent: #c8f53a;
+    --tier-good: #6eb5ff;
+    --tier-average: #ffd166;
+    --tier-below: #ff8c42;
+    --tier-poor: #ff4d4d;
+    --tier-error: #444;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--bg); color: var(--text); font-family: 'DM Sans', sans-serif; font-size: 13px; line-height: 1.5; min-height: 100vh; overflow-x: hidden; }
+  body::before { content: ''; position: fixed; inset: 0; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.035'/%3E%3C/svg%3E"); pointer-events: none; z-index: 1000; opacity: 0.4; }
+
+  /* HEADER */
+  header { position: sticky; top: 0; z-index: 100; background: rgba(8,8,8,0.95); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); padding: 0 24px; }
+  .header-inner { max-width: 1600px; margin: 0 auto; display: flex; align-items: center; gap: 24px; height: 56px; }
+  .logo { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 0.12em; color: var(--accent); white-space: nowrap; flex-shrink: 0; }
+  .logo span { color: var(--muted); font-size: 11px; font-family: 'DM Mono', monospace; letter-spacing: 0.05em; margin-left: 10px; vertical-align: middle; }
+  .search-wrap { flex: 1; max-width: 320px; position: relative; }
+  .search-wrap svg { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--muted); pointer-events: none; }
+  #search { width: 100%; background: var(--surface); border: 1px solid var(--border-bright); border-radius: 6px; padding: 8px 12px 8px 36px; color: var(--text); font-family: 'DM Mono', monospace; font-size: 12px; outline: none; transition: border-color 0.15s; }
+  #search:focus { border-color: var(--accent); }
+  #search::placeholder { color: var(--muted); }
+  .filters { display: flex; gap: 4px; align-items: center; flex-wrap: wrap; }
+  .filter-btn { background: none; border: 1px solid var(--border-bright); border-radius: 4px; color: var(--muted); font-family: 'DM Mono', monospace; font-size: 10px; padding: 5px 9px; cursor: pointer; transition: all 0.15s; white-space: nowrap; letter-spacing: 0.04em; display: flex; align-items: center; gap: 5px; }
+  .filter-btn .dot { width: 6px; height: 6px; border-radius: 50%; flex-shrink: 0; }
+  .filter-btn:hover { border-color: var(--accent); color: var(--text); }
+  .filter-btn.active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
+  .header-stats { margin-left: auto; font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); white-space: nowrap; }
+  .header-stats strong { color: var(--accent); font-weight: 500; }
+
+  /* STATS BAR */
+  .stats-bar { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0 24px; }
+  .stats-inner { max-width: 1600px; margin: 0 auto; display: flex; overflow-x: auto; }
+  .stat-cell { display: flex; flex-direction: column; align-items: center; padding: 14px 24px; border-right: 1px solid var(--border); cursor: pointer; transition: background 0.15s; flex-shrink: 0; position: relative; }
+  .stat-cell:hover { background: rgba(255,255,255,0.02); }
+  .stat-num { font-family: 'Bebas Neue', sans-serif; font-size: 34px; line-height: 1; margin-bottom: 3px; }
+  .stat-label { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+
+  /* HISTOGRAM */
+  .histogram { max-width: 1600px; margin: 0 auto; padding: 14px 24px; border-bottom: 1px solid var(--border); background: var(--surface); }
+  .histogram-label { font-family: 'DM Mono', monospace; font-size: 9px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 7px; }
+  .histogram-bars { display: flex; gap: 2px; align-items: flex-end; height: 36px; }
+  .hist-bar { flex: 1; border-radius: 1px 1px 0 0; min-height: 2px; cursor: pointer; transition: opacity 0.15s; position: relative; }
+  .hist-bar:hover { opacity: 1 !important; }
+  .hist-bar:hover::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); background: #1a1a1a; border: 1px solid var(--border-bright); border-radius: 3px; padding: 3px 7px; font-family: 'DM Mono', monospace; font-size: 9px; color: var(--text); white-space: nowrap; pointer-events: none; z-index: 10; }
+
+  /* DIST BAR */
+  .dist-bar-wrap { background: var(--surface); border-bottom: 1px solid var(--border); padding: 0 24px; }
+  .dist-bar-inner { max-width: 1600px; margin: 0 auto; padding: 10px 0; }
+  .dist-bar { height: 4px; border-radius: 2px; display: flex; overflow: hidden; gap: 2px; margin-bottom: 5px; }
+  .dist-segment { height: 100%; border-radius: 2px; }
+  .dist-labels { display: flex; justify-content: space-between; font-family: 'DM Mono', monospace; font-size: 9px; color: var(--muted); }
+
+  /* GRID */
+  main { max-width: 1600px; margin: 0 auto; padding: 20px 24px; }
+  .grid-header { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; }
+  .grid-title { font-family: 'Bebas Neue', sans-serif; font-size: 16px; letter-spacing: 0.08em; color: var(--muted); }
+  .grid-count { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); }
+  .sort-controls { margin-left: auto; display: flex; gap: 4px; }
+  .sort-btn { background: none; border: 1px solid var(--border-bright); border-radius: 4px; color: var(--muted); font-family: 'DM Mono', monospace; font-size: 10px; padding: 4px 8px; cursor: pointer; transition: all 0.15s; letter-spacing: 0.04em; }
+  .sort-btn:hover { color: var(--text); }
+  .sort-btn.active { color: var(--accent); border-color: var(--accent); background: var(--accent-dim); }
+
+  #grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 2px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 2px; overflow: hidden; cursor: pointer; transition: transform 0.15s, border-color 0.15s, box-shadow 0.15s; position: relative; animation: cardIn 0.25s ease both; }
+  @keyframes cardIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  .card:hover { border-color: var(--border-bright); transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.6); z-index: 2; }
+  .card-img { width: 100%; aspect-ratio: 16/10; background: #0d0d0d; position: relative; overflow: hidden; }
+  .card-img img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform 0.4s ease; filter: brightness(0.88); }
+  .card:hover .card-img img { transform: scale(1.05); filter: brightness(1); }
+  .card-img-placeholder { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: repeating-linear-gradient(45deg,#0a0a0a,#0a0a0a 8px,#111 8px,#111 16px); color: var(--dim); font-size: 18px; }
+  .card-score-badge { position: absolute; top: 8px; right: 8px; font-family: 'Bebas Neue', sans-serif; font-size: 21px; line-height: 1; padding: 2px 7px 1px; border-radius: 3px; backdrop-filter: blur(8px); }
+  .card-rank { position: absolute; top: 8px; left: 8px; font-family: 'DM Mono', monospace; font-size: 9px; color: rgba(255,255,255,0.35); letter-spacing: 0.04em; background: rgba(0,0,0,0.55); padding: 2px 5px; border-radius: 2px; backdrop-filter: blur(4px); }
+  .card-body { padding: 9px 11px; border-top: 1px solid var(--border); }
+  .card-name { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--text); letter-spacing: 0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: 5px; }
+  .card-bottom { display: flex; align-items: center; justify-content: space-between; }
+  .card-tier { font-family: 'DM Mono', monospace; font-size: 8px; letter-spacing: 0.08em; text-transform: uppercase; padding: 2px 5px; border-radius: 2px; flex-shrink: 0; }
+  .card-bar-wrap { flex: 1; height: 3px; background: var(--border-bright); border-radius: 2px; margin: 0 7px; overflow: hidden; }
+  .card-bar { height: 100%; border-radius: 2px; }
+
+  /* TIER COLORS */
+  .tier-excellent { color: var(--tier-excellent); background: rgba(200,245,58,0.1); border: 1px solid rgba(200,245,58,0.2); }
+  .tier-excellent-bar { background: var(--tier-excellent); }
+  .tier-excellent-score { color: var(--tier-excellent); background: rgba(200,245,58,0.18); }
+  .tier-good { color: var(--tier-good); background: rgba(110,181,255,0.1); border: 1px solid rgba(110,181,255,0.2); }
+  .tier-good-bar { background: var(--tier-good); }
+  .tier-good-score { color: var(--tier-good); background: rgba(110,181,255,0.18); }
+  .tier-average { color: var(--tier-average); background: rgba(255,209,102,0.1); border: 1px solid rgba(255,209,102,0.2); }
+  .tier-average-bar { background: var(--tier-average); }
+  .tier-average-score { color: var(--tier-average); background: rgba(255,209,102,0.18); }
+  .tier-below-average { color: var(--tier-below); background: rgba(255,140,66,0.1); border: 1px solid rgba(255,140,66,0.2); }
+  .tier-below-average-bar { background: var(--tier-below); }
+  .tier-below-average-score { color: var(--tier-below); background: rgba(255,140,66,0.18); }
+  .tier-poor { color: var(--tier-poor); background: rgba(255,77,77,0.1); border: 1px solid rgba(255,77,77,0.2); }
+  .tier-poor-bar { background: var(--tier-poor); }
+  .tier-poor-score { color: var(--tier-poor); background: rgba(255,77,77,0.18); }
+  .tier-error { color: #555; background: rgba(68,68,68,0.15); border: 1px solid rgba(68,68,68,0.25); }
+  .tier-error-bar { background: #444; }
+  .tier-error-score { color: #555; background: rgba(68,68,68,0.25); }
+
+  /* MODAL */
+  #modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 500; backdrop-filter: blur(14px); align-items: center; justify-content: center; padding: 24px; }
+  #modal-overlay.open { display: flex; }
+  #modal { background: var(--surface); border: 1px solid var(--border-bright); border-radius: 4px; max-width: 980px; width: 100%; max-height: 92vh; overflow-y: auto; animation: modalIn 0.18s ease; position: relative; }
+  @keyframes modalIn { from { opacity: 0; transform: scale(0.97) translateY(10px); } to { opacity: 1; transform: scale(1) translateY(0); } }
+  .modal-header { display: flex; align-items: center; padding: 15px 20px; border-bottom: 1px solid var(--border); gap: 16px; position: sticky; top: 0; background: var(--surface); z-index: 10; }
+  .modal-title { font-family: 'DM Mono', monospace; font-size: 14px; color: var(--text); flex: 1; }
+  .modal-rank-sub { font-family: 'DM Mono', monospace; font-size: 10px; color: var(--muted); margin-top: 2px; }
+  .modal-score-big { font-family: 'Bebas Neue', sans-serif; font-size: 46px; line-height: 1; }
+  .modal-close { background: none; border: 1px solid var(--border-bright); border-radius: 4px; color: var(--muted); width: 32px; height: 32px; cursor: pointer; font-size: 16px; display: flex; align-items: center; justify-content: center; transition: all 0.15s; flex-shrink: 0; }
+  .modal-close:hover { border-color: var(--accent); color: var(--accent); }
+  .section-tabs { display: flex; gap: 4px; padding: 10px 16px; border-bottom: 1px solid var(--border); overflow-x: auto; background: var(--bg); }
+  .section-tab { background: none; border: 1px solid var(--border-bright); border-radius: 3px; color: var(--muted); padding: 4px 10px; cursor: pointer; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: 0.04em; transition: all 0.12s; white-space: nowrap; }
+  .section-tab:hover { color: var(--text); }
+  .section-tab.active { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
+  .modal-img-wrap { background: #060606; text-align: center; overflow: hidden; max-height: 60vh; }
+  .modal-img-wrap img { max-width: 100%; display: block; margin: 0 auto; }
+  .modal-meta { display: flex; border-top: 1px solid var(--border); }
+  .modal-meta-cell { flex: 1; padding: 12px 16px; border-right: 1px solid var(--border); display: flex; flex-direction: column; gap: 3px; }
+  .modal-meta-cell:last-child { border-right: none; }
+  .meta-label { font-family: 'DM Mono', monospace; font-size: 9px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+  .meta-value { font-family: 'DM Mono', monospace; font-size: 12px; }
+  .modal-nav { display: flex; align-items: center; justify-content: space-between; padding: 10px 16px; border-top: 1px solid var(--border); }
+  .modal-nav-btn { background: none; border: 1px solid var(--border-bright); border-radius: 4px; color: var(--muted); padding: 6px 14px; cursor: pointer; font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.05em; transition: all 0.15s; }
+  .modal-nav-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .modal-position { font-family: 'DM Mono', monospace; font-size: 11px; color: var(--muted); }
+
+  .empty { grid-column: 1 / -1; text-align: center; padding: 80px 0; color: var(--muted); }
+  .empty-icon { font-size: 36px; margin-bottom: 12px; opacity: 0.3; }
+  .empty-text { font-family: 'DM Mono', monospace; font-size: 12px; letter-spacing: 0.05em; }
+
+  #load-more { display: block; width: 100%; margin-top: 20px; padding: 13px; background: none; border: 1px solid var(--border-bright); border-radius: 4px; color: var(--muted); font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.06em; cursor: pointer; transition: all 0.15s; text-transform: uppercase; }
+  #load-more:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-glow); }
+
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--dim); border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <div class="logo">AESTHETIC INDEX <span>1006 SITES</span></div>
+    <div class="search-wrap">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      <input type="text" id="search" placeholder="search domain..." autocomplete="off" spellcheck="false">
+    </div>
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-tier="all"><span class="dot" style="background:#555"></span>ALL</button>
+      <button class="filter-btn" data-tier="excellent"><span class="dot" style="background:var(--tier-excellent)"></span>EXCELLENT</button>
+      <button class="filter-btn" data-tier="good"><span class="dot" style="background:var(--tier-good)"></span>GOOD</button>
+      <button class="filter-btn" data-tier="average"><span class="dot" style="background:var(--tier-average)"></span>AVERAGE</button>
+      <button class="filter-btn" data-tier="below-average"><span class="dot" style="background:var(--tier-below)"></span>BELOW</button>
+      <button class="filter-btn" data-tier="poor"><span class="dot" style="background:var(--tier-poor)"></span>POOR</button>
+      <button class="filter-btn" data-tier="error"><span class="dot" style="background:#444"></span>ERROR</button>
+    </div>
+    <div class="header-stats" id="header-stats">Loading...</div>
+  </div>
+</header>
+
+<div class="stats-bar"><div class="stats-inner" id="stats-inner"></div></div>
+<div class="histogram"><div class="histogram-label">Score Distribution — 0 to 100</div><div class="histogram-bars" id="histogram-bars"></div></div>
+<div class="dist-bar-wrap"><div class="dist-bar-inner"><div class="dist-bar" id="dist-bar"></div><div class="dist-labels"><span>0</span><span>POOR</span><span>BELOW</span><span>AVERAGE</span><span>GOOD</span><span>EXCELLENT</span><span>100</span></div></div></div>
+
+<main>
+  <div class="grid-header">
+    <div class="grid-title">RANKED SITES</div>
+    <div class="grid-count" id="grid-count"></div>
+    <div class="sort-controls">
+      <button class="sort-btn active" data-sort="score">SCORE ↓</button>
+      <button class="sort-btn" data-sort="alpha">A–Z</button>
+    </div>
+  </div>
+  <div id="grid"></div>
+  <button id="load-more">LOAD MORE</button>
+</main>
+
+<div id="modal-overlay">
+  <div id="modal">
+    <div class="modal-header">
+      <div style="flex:1">
+        <div class="modal-title" id="modal-title">—</div>
+        <div class="modal-rank-sub" id="modal-rank-label"></div>
+      </div>
+      <div class="modal-score-big" id="modal-score-big"></div>
+      <button class="modal-close" id="modal-close">✕</button>
+    </div>
+    <div class="section-tabs" id="section-tabs"></div>
+    <div class="modal-img-wrap"><img id="modal-img" src="" alt="" loading="lazy"></div>
+    <div class="modal-meta">
+      <div class="modal-meta-cell"><div class="meta-label">Score</div><div class="meta-value" id="meta-score"></div></div>
+      <div class="modal-meta-cell"><div class="meta-label">Tier</div><div class="meta-value" id="meta-tier"></div></div>
+      <div class="modal-meta-cell"><div class="meta-label">Rank</div><div class="meta-value" id="meta-rank"></div></div>
+      <div class="modal-meta-cell"><div class="meta-label">Full Screenshot</div><div class="meta-value"><a id="meta-full-link" href="#" target="_blank" style="color:var(--accent);text-decoration:none;font-size:11px">VIEW FULL ↗</a></div></div>
+    </div>
+    <div class="modal-nav">
+      <button class="modal-nav-btn" id="modal-prev">← PREV</button>
+      <div class="modal-position" id="modal-position"></div>
+      <button class="modal-nav-btn" id="modal-next">NEXT →</button>
+    </div>
+  </div>
+</div>
+
+<script>
+let allData=[],filtered=[],currentTier='all',currentSort='score',currentSearch='',displayCount=120,modalIdx=0,currentSection=0;
+const TIER_ORDER=['excellent','good','average','below-average','poor','error'];
+const TC={excellent:'var(--tier-excellent)',good:'var(--tier-good)',average:'var(--tier-average)','below-average':'var(--tier-below)',poor:'var(--tier-poor)',error:'var(--tier-error)'};
+function sc(s){return s>=80?'var(--tier-excellent)':s>=70?'var(--tier-good)':s>=50?'var(--tier-average)':s>=30?'var(--tier-below)':s>=15?'var(--tier-poor)':'#444';}
+function tc(t){return 'tier-'+t;}
+
+function renderStats(data){
+  const counts={};TIER_ORDER.forEach(t=>counts[t]=0);
+  data.forEach(d=>counts[d.tier]=(counts[d.tier]||0)+1);
+  const total=data.length,avg=total?Math.round(data.reduce((s,d)=>s+d.score,0)/total):0;
+  const labels={excellent:'EXCELLENT',good:'GOOD',average:'AVERAGE','below-average':'BELOW AVG',poor:'POOR',error:'ERROR'};
+  document.getElementById('stats-inner').innerHTML=
+    `<div class="stat-cell" data-tier="all"><div class="stat-num" style="color:var(--accent)">${total}</div><div class="stat-label">TOTAL</div></div>`+
+    `<div class="stat-cell" data-tier="all"><div class="stat-num" style="color:var(--text)">${avg}</div><div class="stat-label">AVG SCORE</div></div>`+
+    TIER_ORDER.map(t=>`<div class="stat-cell" data-tier="${t}"><div class="stat-num" style="color:${TC[t]}">${counts[t]}</div><div class="stat-label" style="color:${TC[t]}">${labels[t]}</div></div>`).join('');
+  document.getElementById('dist-bar').innerHTML=TIER_ORDER.map(t=>`<div class="dist-segment" style="flex:${counts[t]};background:${TC[t]};opacity:0.65"></div>`).join('');
+  document.getElementById('header-stats').innerHTML=`<strong>${total}</strong> sites · avg <strong>${avg}</strong>`;
+  document.getElementById('stats-inner').querySelectorAll('.stat-cell').forEach(c=>c.addEventListener('click',()=>setFilter(c.dataset.tier)));
+}
+
+function renderHistogram(data){
+  const buckets=Array(20).fill(0);
+  data.forEach(d=>{const b=Math.min(19,Math.floor(d.score/5));buckets[b]++;});
+  const max=Math.max(...buckets,1);
+  document.getElementById('histogram-bars').innerHTML=buckets.map((count,i)=>{
+    const pct=(count/max*100).toFixed(1);
+    return `<div class="hist-bar" style="height:${Math.max(3,pct)}%;background:${sc(i*5+2)};opacity:0.55" data-tip="${i*5}–${i*5+4}: ${count} sites"></div>`;
+  }).join('');
+}
+
+function applyFilters(){
+  let data=[...allData];
+  if(currentTier!=='all')data=data.filter(d=>d.tier===currentTier);
+  if(currentSearch){const q=currentSearch.toLowerCase();data=data.filter(d=>d.slug.toLowerCase().includes(q));}
+  if(currentSort==='alpha')data.sort((a,b)=>a.slug.localeCompare(b.slug));
+  else data.sort((a,b)=>b.score-a.score);
+  filtered=data;displayCount=60;renderGrid();
+}
+
+function renderGrid(){
+  const grid=document.getElementById('grid');
+  const toShow=filtered.slice(0,displayCount);
+  if(filtered.length===0){
+    grid.innerHTML='<div class="empty"><div class="empty-icon">◌</div><div class="empty-text">NO SITES MATCH FILTER</div></div>';
+    document.getElementById('load-more').style.display='none';
+    document.getElementById('grid-count').textContent='0 sites';return;
+  }
+  grid.innerHTML=toShow.map((d,i)=>{
+    const rank=allData.indexOf(d)+1;
+    const t=tc(d.tier);
+    return `<div class="card" data-idx="${i}" style="animation-delay:${Math.min(i*0.012,0.4)}s">
+      <div class="card-img">
+        <img src="${d.slug}/section-0.png" alt="${d.slug}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <div class="card-img-placeholder" style="display:none">⊘</div>
+        <div class="card-score-badge ${t}-score">${d.score}</div>
+        <div class="card-rank">#${rank}</div>
+      </div>
+      <div class="card-body">
+        <div class="card-name">${d.slug}</div>
+        <div class="card-bottom">
+          <span class="card-tier ${t}">${d.tier.replace('-',' ').toUpperCase()}</span>
+          <div class="card-bar-wrap"><div class="card-bar ${t}-bar" style="width:${d.score}%"></div></div>
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+  grid.querySelectorAll('.card').forEach((card,i)=>card.addEventListener('click',()=>openModal(i)));
+  const lm=document.getElementById('load-more');
+  if(displayCount>=filtered.length){lm.style.display='none';}
+  else{lm.style.display='block';lm.textContent=`LOAD MORE — ${filtered.length-displayCount} REMAINING`;}
+  document.getElementById('grid-count').textContent=`${filtered.length} sites`;
+}
+
+function openModal(idx){modalIdx=idx;currentSection=0;updateModal();document.getElementById('modal-overlay').classList.add('open');}
+
+function updateModal(){
+  const d=filtered[modalIdx];if(!d)return;
+  const rank=allData.indexOf(d)+1;const color=sc(d.score);
+  document.getElementById('modal-title').textContent=d.slug;
+  document.getElementById('modal-rank-label').textContent=`#${rank} of ${allData.length} sites`;
+  document.getElementById('modal-score-big').textContent=d.score;
+  document.getElementById('modal-score-big').style.color=color;
+  document.getElementById('meta-score').textContent=d.score+' / 100';
+  document.getElementById('meta-score').style.color=color;
+  document.getElementById('meta-tier').textContent=d.tier.replace('-',' ').toUpperCase();
+  document.getElementById('meta-tier').style.color=color;
+  document.getElementById('meta-rank').textContent='#'+rank;
+  document.getElementById('meta-full-link').href=d.slug+'/full.png';
+  document.getElementById('modal-position').textContent=`${modalIdx+1} / ${filtered.length}`;
+  document.getElementById('modal-img').src=`${d.slug}/section-${currentSection}.png`;
+  const tabs=document.getElementById('section-tabs');
+  tabs.innerHTML=[0,1,2,3,4,5].map(s=>`<button class="section-tab ${s===currentSection?'active':''}" data-sec="${s}">SECTION ${s}${s===0?' (HERO)':''}</button>`).join('');
+  tabs.querySelectorAll('.section-tab').forEach(t=>t.addEventListener('click',()=>{
+    currentSection=parseInt(t.dataset.sec);
+    document.getElementById('modal-img').src=`${d.slug}/section-${currentSection}.png`;
+    tabs.querySelectorAll('.section-tab').forEach(x=>x.classList.remove('active'));t.classList.add('active');
+  }));
+}
+
+function setFilter(tier){
+  currentTier=tier;
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.toggle('active',b.dataset.tier===tier));
+  applyFilters();
+}
+
+fetch('quality-scores.json').then(r=>r.json()).then(data=>{
+  allData=data.sort((a,b)=>b.score-a.score);filtered=[...allData];
+  renderStats(allData);renderHistogram(allData);renderGrid();
+});
+
+document.getElementById('search').addEventListener('input',e=>{currentSearch=e.target.value.trim();applyFilters();});
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('.filter-btn');if(b)setFilter(b.dataset.tier);});
+document.querySelectorAll('.sort-btn').forEach(b=>b.addEventListener('click',()=>{
+  currentSort=b.dataset.sort;
+  document.querySelectorAll('.sort-btn').forEach(x=>x.classList.remove('active'));b.classList.add('active');applyFilters();
+}));
+document.getElementById('load-more').addEventListener('click',()=>{displayCount+=120;renderGrid();});
+document.getElementById('modal-close').addEventListener('click',()=>document.getElementById('modal-overlay').classList.remove('open'));
+document.getElementById('modal-overlay').addEventListener('click',e=>{if(e.target===document.getElementById('modal-overlay'))document.getElementById('modal-overlay').classList.remove('open');});
+document.getElementById('modal-prev').addEventListener('click',()=>{if(modalIdx>0){modalIdx--;currentSection=0;updateModal();}});
+document.getElementById('modal-next').addEventListener('click',()=>{if(modalIdx<filtered.length-1){modalIdx++;currentSection=0;updateModal();}});
+document.addEventListener('keydown',e=>{
+  const o=document.getElementById('modal-overlay');
+  if(o.classList.contains('open')){
+    if(e.key==='Escape')o.classList.remove('open');
+    if(e.key==='ArrowRight'||e.key==='l'){if(modalIdx<filtered.length-1){modalIdx++;currentSection=0;updateModal();}}
+    if(e.key==='ArrowLeft'||e.key==='h'){if(modalIdx>0){modalIdx--;currentSection=0;updateModal();}}
+  }
+});
+</script>
+</body>
+</html>
